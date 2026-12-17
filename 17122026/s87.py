@@ -1,0 +1,6 @@
+brojevi = [10, 20, 30, 40, 50]
+brojevi[2]
+brojevi[-2]
+brojevi[-5]
+brojevi[len(brojevi) - 1]
+brojevi[-1]
